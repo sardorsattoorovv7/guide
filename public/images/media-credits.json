@@ -1,0 +1,35 @@
+{
+  "logo": {
+    "file": "gosilk-logo.svg",
+    "original": "gosilk-logo.png",
+    "source": "User supplied GoSilk Travel logo",
+    "preparation": "Background removed with the built-in image editing tool; colour traced to self-contained SVG paths using VTracer. Original design retained as reference; vector tracing approximates colour and fine detail.",
+    "variants": {
+      "horizontal": "gosilk-logo.svg",
+      "stacked": "gosilk-logo-stacked.svg",
+      "icon": "gosilk-icon.svg",
+      "favicon": "../favicon.svg"
+    }
+  },
+  "unused_legacy_courtyard_video": {
+    "file": "registan-courtyard.mp4",
+    "source": "https://www.pexels.com/video/timeless-beauty-of-samarkand-s-registan-square-32485939/",
+    "creator": "Yaşar Başkurt",
+    "license": "Pexels License",
+    "usage": "Legacy ground-level asset retained for admin choice only; no longer used by the default hero."
+  },
+  "optional_legacy_video": {
+    "source": "https://www.youtube.com/watch?v=lmHJSkP0dTI",
+    "title": "Rare drone flight over Registan Ensemble in Samarkand Uzbekistan",
+    "creator": "Alex Ruan (RuansOnTheRun)",
+    "clip_start_seconds": 60,
+    "clip_end_seconds": 115,
+    "usage": "Official privacy-enhanced YouTube embed. The 55-second aerial excerpt was selected by inspecting the source video storyboards. No video copied or rehosted."
+  },
+  "hero_photo": {
+    "file": "original-0.jpg",
+    "source": "Original GoSilk Travel website photograph",
+    "subject": "Registan Square, Samarkand",
+    "default": true
+  }
+}

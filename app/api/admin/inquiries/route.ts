@@ -1,0 +1,4 @@
+import { database, failure, json } from '../../../../lib/api';
+import { authFailure, requireAdmin } from '../../../../lib/admin-auth';
+export const dynamic = 'force-dynamic';
+export async function GET(request: Request) { try { await requireAdmin(request); const page = Math.max(1, Math.min(10000, Math.trunc(Number(new URL(request.url).searchParams.get('page')) || 1))); const db = database(); const [rows, count] = await db.batch([db.prepare('SELECT id, name, contact, arrival, message, language, created_at AS createdAt, quote FROM inquiries ORDER BY created_at DESC LIMIT 30 OFFSET ?').bind((page - 1) * 30), db.prepare('SELECT COUNT(*) AS count FROM inquiries')]); return json({ inquiries: rows.results.map(value => { const row = value as Record<string, unknown>; return ({ ...row, quote: row.quote ? JSON.parse(String(row.quote)) : null }); }), count: (count.results[0] as { count?: number })?.count ?? 0, page }); } catch (e) { return authFailure(e) ?? failure(e); } }

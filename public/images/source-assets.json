@@ -1,0 +1,83 @@
+[
+  {
+    "file": "original-0.jpg",
+    "alt": "Registon sayohati",
+    "dimensions": [
+      960,
+      428
+    ],
+    "bytes": 113036
+  },
+  {
+    "file": "original-1.jpg",
+    "alt": "Tarixiy Buxoro",
+    "dimensions": [
+      960,
+      1200
+    ],
+    "bytes": 350707
+  },
+  {
+    "file": "original-2.jpg",
+    "alt": "Xiva shahri",
+    "dimensions": [
+      960,
+      720
+    ],
+    "bytes": 191586
+  },
+  {
+    "file": "original-3.jpg",
+    "alt": "Samarqand",
+    "dimensions": [
+      960,
+      428
+    ],
+    "bytes": 113036
+  },
+  {
+    "file": "original-4.jpg",
+    "alt": "Buxoro",
+    "dimensions": [
+      960,
+      1200
+    ],
+    "bytes": 350707
+  },
+  {
+    "file": "original-5.jpg",
+    "alt": "Xiva",
+    "dimensions": [
+      960,
+      720
+    ],
+    "bytes": 191586
+  },
+  {
+    "file": "original-6.jpg",
+    "alt": "Toshkent",
+    "dimensions": [
+      960,
+      718
+    ],
+    "bytes": 372181
+  },
+  {
+    "file": "original-7.jpg",
+    "alt": "Shahrisabz",
+    "dimensions": [
+      960,
+      720
+    ],
+    "bytes": 177571
+  },
+  {
+    "file": "original-8.jpg",
+    "alt": "Nukus",
+    "dimensions": [
+      960,
+      1440
+    ],
+    "bytes": 442560
+  }
+]
